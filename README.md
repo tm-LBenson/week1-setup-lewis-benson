@@ -7,3 +7,5 @@
 
 ![alt text](image.png)
 
+## Git config outputs:
+
